@@ -1,15 +1,47 @@
-/node_modules
+/vendor/
+/node_modules/
+
+# Laravel specific
 /public/hot
 /public/storage
 /storage/*.key
-/vendor
+/storage/app/public/*
+/storage/debugbar/*
+/storage/framework/cache/**
+/storage/framework/sessions/**
+/storage/framework/views/**
+/storage/logs/*
+
+# Environment
 .env
+.env.*.backup
 .env.backup
+
+# Cache & Build
 .phpunit.result.cache
-docker-compose.override.yml
-Homestead.json
-Homestead.yaml
+composer.lock
 npm-debug.log
 yarn-error.log
+*.cache
+*.log
+
+# IDE Files
 /.idea
 /.vscode
+/.phpstorm.meta.php
+.php_cs
+.php_cs.cache
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Laravel Mix build outputs (optional)
+public/js/*.map
+public/css/*.map
+
+# NPM lock (opsional)
+package-lock.json
